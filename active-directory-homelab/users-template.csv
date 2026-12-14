@@ -1,0 +1,4 @@
+FirstName,LastName,SamAccountName,Title,Department,OrganizationalUnit,SecurityGroup,TempPassword
+Jordan,Doe,jdoe,IT Support Technician,IT,"OU=Support-Tier1,OU=Corp-Users,DC=corp,DC=lab",GG-Helpdesk-Tier1,ChangeMe!Lab2026
+Alex,Smith,asmith,Financial Analyst,Finance,"OU=Finance,OU=Corp-Users,DC=corp,DC=lab",GG-Finance-Staff,ChangeMe!Lab2026
+Taylor,Reed,treed,Operations Coordinator,Operations,"OU=Operations,OU=Corp-Users,DC=corp,DC=lab",GG-Ops-Staff,ChangeMe!Lab2026
